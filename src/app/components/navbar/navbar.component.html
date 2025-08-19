@@ -1,0 +1,125 @@
+<nav class="navbar bg-white shadow-sm rounded-4 my-3 px-3">
+    <div class="container-fluid">
+
+        <!-- Brand -->
+        <a class="navbar-brand d-flex align-items-center fw-bold" routerLink="/">
+            <img src="assets/logo/TestLogo.svg" alt="Tech.Care" height="36" class="me-2">
+        </a>
+
+        <!-- Desktop nav -->
+        <ul class="navbar-nav d-none d-lg-flex flex-row ms-auto align-items-center gap-3">
+            <li class="nav-item">
+                <a class="nav-link" routerLink="/overview" routerLinkActive="active">
+                    <img src="assets/icons/home.svg" alt="home" />
+                    <span>
+                        Overview
+                    </span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active-pill" routerLink="/patients" routerLinkActive="active-pill"
+                    [routerLinkActiveOptions]="{exact:true}">
+                    <img src="assets/icons/group.svg" alt="group" />
+                    <span>
+                        Patients
+                    </span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" routerLink="/schedule" routerLinkActive="active">
+                    <img src="assets/icons/calendar.svg" alt="calendar" />
+                    <span>
+                        Schedule
+                    </span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" routerLink="/messages" routerLinkActive="active">
+                    <img src="assets/icons/chat.svg" alt="chat" />
+                    <span>
+                        Message
+                    </span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" routerLink="/transactions" routerLinkActive="active">
+                    <img src="assets/icons/card.svg" alt="card" />
+                    <span>
+                        Transactions
+                    </span>
+                </a>
+            </li>
+        </ul>
+
+        <!-- Desktop profile -->
+        <div class="d-none d-lg-flex align-items-center ms-3">
+            <img src="assets/pictures/profile.png" class="rounded-circle me-2" width="40" height="40"
+                alt="Dr. Jose Simmons">
+            <div class="text-nowrap">
+                <div class="fs-xs fw-bold">Dr. Jose Simmons</div>
+                <small class="fs-xs text-muted">General Practitioner</small>
+            </div>
+            <div class="vertical-line"></div>
+            <div class="profile-icons">
+                <img class="icon" src="assets/icons/settings.svg" alt="settings">
+                <img class="icon" src="assets/icons/three-dots.svg" alt="three-dots">
+            </div>
+        </div>
+
+        <!-- Mobile toggle -->
+        <button class="btn d-lg-none ms-auto" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu"
+            aria-controls="mobileMenu" aria-label="Open menu">
+            <img class="icon" src="assets/icons/three-dots.svg" alt="three-dots">
+
+        </button>
+    </div>
+</nav>
+
+<!-- MOBILE SIDEBAR -->
+<div class="offcanvas offcanvas-start offcanvas-nav" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+    <div class="offcanvas-header">
+        <a class="navbar-brand fw-bold d-flex align-items-center" routerLink="/" data-bs-dismiss="offcanvas">
+            <img src="assets/logo/TestLogo.svg" alt="Tech.Care" height="32" class="me-2">
+        </a>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+
+    <div class="offcanvas-body d-flex flex-column">
+
+        <!-- Mobile nav links with icons -->
+        <a class="off-link" routerLink="/overview" routerLinkActive="active-pill" data-bs-dismiss="offcanvas">
+            <img src="assets/icons/home.svg" class="me-2" width="16" height="16" alt="home"> Overview
+        </a>
+        <a class="off-link" routerLink="/patients" routerLinkActive="active-pill" data-bs-dismiss="offcanvas">
+            <img src="assets/icons/group.svg" class="me-2" width="16" height="16" alt="patients"> Patients
+        </a>
+        <a class="off-link" routerLink="/schedule" routerLinkActive="active-pill" data-bs-dismiss="offcanvas">
+            <img src="assets/icons/calendar.svg" class="me-2" width="16" height="16" alt="schedule"> Schedule
+        </a>
+        <a class="off-link" routerLink="/messages" routerLinkActive="active-pill" data-bs-dismiss="offcanvas">
+            <img src="assets/icons/chat.svg" class="me-2" width="16" height="16" alt="messages"> Message
+        </a>
+        <a class="off-link" routerLink="/transactions" routerLinkActive="active-pill" data-bs-dismiss="offcanvas">
+            <img src="assets/icons/card.svg" class="me-2" width="16" height="16" alt="transactions"> Transactions
+        </a>
+
+        <hr class="my-3">
+
+        <!-- Mobile profile section -->
+        <div class="d-flex align-items-center justify-content-between">
+            <img src="assets/pictures/profile.png" class="rounded-circle me-2" width="40" height="40"
+                alt="Dr. Jose Simmons">
+            <div>
+                <div class="fw-semibold">Dr. Jose Simmons</div>
+                <small class="text-muted">General Practitioner</small>
+            </div>
+            <!-- Profile actions -->
+            <div class="d-flex gap-1">
+                <img class="icon" src="assets/icons/settings.svg" alt="settings">
+                <img class="icon" src="assets/icons/three-dots.svg" alt="more">
+            </div>
+        </div>
+
+
+    </div>
+</div>
