@@ -2,12 +2,14 @@ import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 
 import { PatientsRoutingModule } from './patients-routing.module';
-import { PatientsComponent } from './patients.component';
+import { PatientsComponent } from './components/patient-page/patients.component';
+import { PatientListComponent } from './components/patient-list/patient-list.component';
 
 
 @NgModule({
   declarations: [
-    PatientsComponent
+    PatientsComponent,
+    PatientListComponent
   ],
   imports: [
     CommonModule,

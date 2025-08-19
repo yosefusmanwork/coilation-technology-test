@@ -1,0 +1,88 @@
+<div class="container-fluid py-3">
+  <div class="row g-3">
+    
+    <!-- Patients Sidebar -->
+    <div class="col-lg-3 col-md-4">
+      <div class="card p-3 h-100">
+        <h6 class="fw-bold mb-2">Patients</h6>
+        <div class="input-group mb-3">
+          <input type="text" class="form-control" placeholder="Search">
+          <span class="input-group-text"><i class="bi bi-search"></i></span>
+        </div>
+        <ul class="list-unstyled patient-list">
+          <li class="active">Jessica Taylor <small class="text-muted">Female, 28</small></li>
+          <li>Emily Williams <small class="text-muted">Female, 18</small></li>
+          <li>Ryan Johnson <small class="text-muted">Male, 45</small></li>
+          <!-- more patients -->
+        </ul>
+      </div>
+    </div>
+
+    <!-- Middle Content -->
+    <div class="col-lg-6 col-md-8">
+      <!-- Diagnosis History -->
+      <div class="card p-3 mb-3">
+        <h6 class="fw-bold">Diagnosis History</h6>
+        <canvas id="bpChart" height="120"></canvas>
+        <div class="d-flex justify-content-between mt-3">
+          <div class="mini-card blue">Respiratory Rate <br><b>20 bpm</b></div>
+          <div class="mini-card pink">Temperature <br><b>98.6°F</b></div>
+          <div class="mini-card red">Heart Rate <br><b>78 bpm</b></div>
+        </div>
+      </div>
+
+      <!-- Diagnostic List -->
+      <div class="card p-3">
+        <h6 class="fw-bold">Diagnostic List</h6>
+        <table class="table table-sm">
+          <thead>
+            <tr>
+              <th>Problem/Diagnosis</th>
+              <th>Description</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Hypertension</td>
+              <td>Chronic high blood pressure</td>
+              <td><span class="badge bg-warning">Under Observation</span></td>
+            </tr>
+            <tr>
+              <td>Type 2 Diabetes</td>
+              <td>Insulin resistance</td>
+              <td><span class="badge bg-success">Cured</span></td>
+            </tr>
+            <!-- more rows -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Profile Section -->
+    <div class="col-lg-3 col-12">
+      <!-- Profile Card -->
+      <div class="card p-3 mb-3 text-center">
+        <img src="assets/pictures/patient.png" class="rounded-circle mb-2" width="100" height="100" alt="">
+        <h6 class="fw-bold">Jessica Taylor</h6>
+        <small class="text-muted">Female, 28</small>
+        <ul class="list-unstyled text-start mt-3">
+          <li><i class="bi bi-calendar"></i> 23 Aug 1996</li>
+          <li><i class="bi bi-telephone"></i> (415) 555-1234</li>
+          <li><i class="bi bi-shield"></i> Sunrise Health Assurance</li>
+        </ul>
+        <button class="btn btn-teal w-100 mt-2">Show All Information</button>
+      </div>
+
+      <!-- Lab Results -->
+      <div class="card p-3">
+        <h6 class="fw-bold">Lab Results</h6>
+        <ul class="list-unstyled">
+          <li class="d-flex justify-content-between align-items-center">Blood Tests <i class="bi bi-download"></i></li>
+          <li class="d-flex justify-content-between align-items-center">CT Scans <i class="bi bi-download"></i></li>
+          <li class="d-flex justify-content-between align-items-center">X-Rays <i class="bi bi-download"></i></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>

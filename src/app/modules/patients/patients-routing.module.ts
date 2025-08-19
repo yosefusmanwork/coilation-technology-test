@@ -1,6 +1,6 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
-import { PatientsComponent } from './patients.component';
+import { PatientsComponent } from './components/patient-page/patients.component';
 
 const routes: Routes = [
   {

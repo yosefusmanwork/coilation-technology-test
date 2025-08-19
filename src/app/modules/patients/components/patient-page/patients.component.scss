@@ -1,0 +1,69 @@
+.card {
+  border-radius: 16px;
+  border: none;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.patient-list li {
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.patient-list li.active {
+  background: #E6FCF9;
+  color: #00796B;
+  font-weight: 600;
+}
+
+.mini-card {
+  flex: 1;
+  text-align: center;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+.mini-card.blue { background: #E6F7FF; color: #007BFF; }
+.mini-card.pink { background: #FFF0F5; color: #FF4081; }
+.mini-card.red { background: #FFE6E6; color: #E53935; }
+
+.btn-teal {
+  background: #01F0D0;
+  color: #073B4C;
+  font-weight: 600;
+  border-radius: 12px;
+}
+
+.patient-list li {
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 6px;
+}
+.patient-list li.active {
+  background: #E6FCF9;
+  color: #00796B;
+  font-weight: 600;
+}
+
+/* Search Tray (hidden by default) */
+.search-tray {
+  position: fixed;
+  top: 0;
+  right: -320px; /* hidden offscreen */
+  width: 320px;
+  height: 100vh;
+  background: #fff;
+  box-shadow: -2px 0 8px rgba(0,0,0,0.1);
+  padding: 16px;
+  transition: right 0.3s ease-in-out;
+  z-index: 1050;
+}
+.search-tray.active {
+  right: 0; /* slide in */
+}
+.tray-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}

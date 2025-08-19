@@ -56,6 +56,9 @@
 
 .navbar {
     font-family: 'Manrope';
+    position: sticky;
+    top: 16px;
+    z-index: 1;
 }
 
 .icon {
