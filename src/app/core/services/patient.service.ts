@@ -11,17 +11,6 @@ export class PatientService {
   constructor(private http: HttpClient) {}
 
   getPatients(): Observable<Patient[]> {
-    const token = btoa(`${'Yosed'}:${'1122333'}`);
-
-    // Set headers
-    const headers = new HttpHeaders({
-      Authorization: `Basic ${token}`,
-      'Content-Type': 'application/json',
-    });
-
-    // Make the HTTP GET request
-    return this.http.get<Patient[]>(`${environment.apiBaseUrl}`, {
-      headers,
-    });
+    return this.http.get<Patient[]>(`${environment.apiBaseUrl}`);
   }
 }
