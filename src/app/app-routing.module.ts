@@ -6,16 +6,19 @@ const routes: Routes = [
   { path: '', redirectTo: '/patients', pathMatch: 'full' },
   {
     path: 'patients',
-    loadChildren: () => import('./modules/patients/patients.module').then(m => m.PatientsModule)
+    loadChildren: () =>
+      import('./modules/patients/patients.module').then(
+        (m) => m.PatientsModule
+      ),
   },
   {
     path: '**',
-    component: PageNotFoundComponent
-  }
+    component: PageNotFoundComponent,
+  },
 ];
 
 @NgModule({
-  imports: [RouterModule.forRoot(routes)],
-  exports: [RouterModule]
+  imports: [RouterModule.forRoot(routes, { useHash: true })],
+  exports: [RouterModule],
 })
-export class AppRoutingModule { }
+export class AppRoutingModule {}
