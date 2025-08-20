@@ -1,0 +1,9 @@
+<h6 class="fw-bold mb-4">Lab Results</h6>
+<ul class="list-unstyled">
+    <li *ngFor="let labResult of labResults" class="d-flex justify-content-between align-items-center pointer my-1 p-2">
+        <span class="fs-xs fw-medium">
+            {{labResult}}
+        </span>
+        <img src="assets/icons/download.png" alt="" class="icon">
+    </li>
+</ul>

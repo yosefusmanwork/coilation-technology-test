@@ -1,5 +1,4 @@
 /* You can add global styles to this file, and also import other style files */
-
 body {
     background: #F6F7F8 0% 0% no-repeat padding-box;
     font-family: var(--font-family-manrope);
@@ -94,4 +93,8 @@ body {
 .icon {
     height: 14px;
     width: 14px;
+}
+
+.pointer{
+    cursor: pointer;
 }

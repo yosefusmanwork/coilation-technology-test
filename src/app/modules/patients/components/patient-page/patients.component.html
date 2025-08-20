@@ -45,12 +45,7 @@
 
       <!-- Lab Results -->
       <div class="card p-3">
-        <h6 class="fw-bold">Lab Results</h6>
-        <ul class="list-unstyled">
-          <li class="d-flex justify-content-between align-items-center">Blood Tests <i class="bi bi-download"></i></li>
-          <li class="d-flex justify-content-between align-items-center">CT Scans <i class="bi bi-download"></i></li>
-          <li class="d-flex justify-content-between align-items-center">X-Rays <i class="bi bi-download"></i></li>
-        </ul>
+        <app-lab-results [labResults]="activePatient?.lab_results ?? []"></app-lab-results>
       </div>
     </div>
   </div>

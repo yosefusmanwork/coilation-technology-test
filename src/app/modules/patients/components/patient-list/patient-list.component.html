@@ -9,7 +9,8 @@
 </div>
 
 <ul class="list-unstyled patient-list">
-    <li *ngFor="let patient of patients | patientFilter:searchTerm" class="d-flex justify-content-between my-2"
+    <li *ngFor="let patient of patients | patientFilter:searchTerm"
+        class="d-flex justify-content-between my-2 align-items-center"
         [ngClass]="{'active': selectedPatientId == patient.id}" (click)="selectPatient(patient.id)">
         <div class="d-flex gap-3 align-items-center">
             <img [src]="patient.profile_picture" alt="">
