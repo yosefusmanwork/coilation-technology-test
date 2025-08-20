@@ -22,3 +22,31 @@ select {
 .heart-rate {
     background: #FFE6F1
 }
+
+.img{
+    height: 70px;
+}
+.chart-card{
+    background-color: #F4F0FE;
+}
+.systolic-circle-dot {
+  width: 14px;
+  height: 14px;
+  border: 1px solid #FFFFFF;
+  background: #E66FD2;
+  border-radius: 50%;   /* makes it perfectly circular */
+  opacity: 1;
+}
+
+.diastolic-circle-dot {
+  width: 14px;
+  height: 14px;
+  border: 1px solid #FFFFFF;
+  background: #8C6FE6;
+  border-radius: 50%;   /* makes it perfectly circular */
+  opacity: 1;
+}
+
+hr {
+    color: #CBC8D4;
+}

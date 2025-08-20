@@ -1,46 +1,77 @@
-<h6 class="fw-bold">Diagnosis History</h6>
-<div class="card shadow-sm rounded-4 p-4 bg-white">
+<h6 class="fw-bold mb-3">Diagnosis History</h6>
     <!-- Chart Header -->
-    <div class="d-flex justify-content-between align-items-center mb-3">
-        <h6 class="fw-bold">Blood Pressure</h6>
-        <select class="form-select form-select-sm w-auto">
-            <option>Last 6 months</option>
-            <option>Last Year</option>
-        </select>
+
+    <div class="rounded-2 chart-card p-2">
+
+        <div class="d-flex flex-wrap justify-content-around align-items-center mb-3">
+
+            <div class="w-75">
+                <div class="d-flex flex-wrap justify-content-between">
+                    <h6 class="fw-bold">Blood Pressure</h6>
+                    <select class="form-select form-select-sm w-auto me-2">
+                        <option>Last 6 months</option>
+                        <option>Last Year</option>
+                    </select>
+                </div>
+                <canvas baseChart #chart [data]="lineChartData" [options]="lineChartOptions" [type]="'line'">
+                </canvas>
+            </div>
+
+            <div>
+                <div class="d-flex flex-wrap align-items-center gap-1">
+                    <div class="systolic-circle-dot"></div>
+                    <div class=" fs-xs fw-bold">
+                        Systolic
+                    </div>
+                </div>
+                <div class="fs-base fw-bold">{{diagnosisHistory[0]?.blood_pressure?.systolic?.value}}</div>
+                <div class="d-flex flex-wrap align-items-center gap-1">
+                    <img src="assets/icons/ArrowUp.svg" alt="arrow-up">
+                    <span class="fs-xs">{{diagnosisHistory[0]?.blood_pressure?.systolic?.levels}}</span>
+                </div>
+
+                <hr />
+
+                <div class="d-flex flex-wrap align-items-center gap-1">
+                    <div class="diastolic-circle-dot"></div>
+                    <div class=" fs-xs fw-bold">
+                        Diastolic
+                    </div>
+                </div>
+                <div class="fs-base fw-bold"> {{diagnosisHistory[0]?.blood_pressure?.diastolic?.value}}</div>
+                <div class="d-flex flex-wrap align-items-center gap-1">
+                    <img src="assets/icons/ArrowDown.svg" alt="arrow-up">
+                    <span class="fs-xs">{{diagnosisHistory[0]?.blood_pressure?.diastolic?.levels}}</span>
+                </div>
+            </div>
+        </div>
+
     </div>
-
-    <!-- Line Chart -->
-    <canvas baseChart [data]="lineChartData" [options]="lineChartOptions" [type]="'line'">
-    </canvas>
-
-
-
 
     <!-- Stats Row -->
     <div class="row mt-4">
         <div class="col-md-4 mb-3">
             <div class="p-3 rounded-2 res-rate">
-                <img src="assets/icons/respiratory-rate.svg" alt="">
-                <div class="fs-base">Respiratory Rate</div>
+                <img src="assets/icons/respiratory-rate.svg" alt="" class="img">
+                <div class="fs-sm">Respiratory Rate</div>
                 <div class="mt-2 fw-bold fs-xl"> {{ diagnosisHistory[0]?.respiratory_rate?.value }} bpm</div>
                 <small class="text-muted fs-xs">{{ diagnosisHistory[0]?.respiratory_rate?.levels }}</small>
             </div>
         </div>
         <div class="col-md-4 mb-3">
             <div class="p-3 rounded-2 temperature">
-                <img src="assets/icons/temperature.svg" alt="">
-                <div class="fs-base">Temperature</div>
+                <img src="assets/icons/temperature.svg" alt="" class="img">
+                <div class="fs-sm">Temperature</div>
                 <div class="mt-2 fw-bold fs-xl"> {{ diagnosisHistory[0]?.temperature?.value }} F</div>
                 <small class="text-muted fs-xs">{{ diagnosisHistory[0]?.temperature?.levels }}</small>
             </div>
         </div>
         <div class="col-md-4 mb-3">
             <div class="p-3 rounded-2 heart-rate">
-                <img src="assets/icons/HeartBPM.svg" alt="">
-                <div>Heart Rate</div>
+                <img src="assets/icons/HeartBPM.svg" alt="" class="img">
+                <div class="fs-sm">Heart Rate</div>
                 <div class="mt-2 fw-bold fs-xl"> {{ diagnosisHistory[0]?.heart_rate?.value }} bpm</div>
                 <small class="text-muted fs-xs">{{ diagnosisHistory[0]?.heart_rate?.levels }}</small>
             </div>
         </div>
     </div>
-</div>

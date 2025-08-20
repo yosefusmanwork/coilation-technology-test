@@ -1,36 +1,35 @@
 <div class="py-3">
-  <div class="row g-3">
-
+  <div class="row g-3 h-100">
     <!-- Patients Sidebar -->
-    <div class="col-lg-3 col-md-4">
-      <div class="card p-2 h-100">
+    <div class="col-lg-3 col-md-4 patient-block" >
+      <div class="card p-2">
         <app-patient-list [patients]="patients" [selectedPatientId]="activePatient?.id ?? 0"
           (patientSelected)="onPatientSelected($event)"></app-patient-list>
       </div>
     </div>
 
     <!-- Middle Content -->
-    <div class="col-lg-6 col-md-8">
+    <div class="col-lg-6 col-md-8 d-flex flex-column">
       <!-- Diagnosis History -->
-      <div class="card p-3 mb-3">
+      <div class="card p-3 mb-3 flex-shrink-1 overflow-auto">
         <app-diagnosis-history [diagnosisHistory]="activePatient?.diagnosis_history ?? []"></app-diagnosis-history>
       </div>
 
       <!-- Diagnostic List -->
-      <div class="card p-3">
+      <div class="card p-3 flex-grow-1 overflow-auto">
         <app-diagnostics-list [diagnostics]="activePatient?.diagnostic_list ?? []"></app-diagnostics-list>
       </div>
     </div>
 
     <!-- Profile Section -->
-    <div class="col-lg-3 col-12">
+    <div class="col-lg-3 col-12 d-flex flex-column" >
       <!-- Profile Card -->
       <div class="card p-3 mb-3">
         <app-profile [patient]="activePatient"></app-profile>
       </div>
 
       <!-- Lab Results -->
-      <div class="card p-3">
+      <div class="card p-3 results-section flex-grow-1 overflow-auto">
         <app-lab-results [labResults]="activePatient?.lab_results ?? []"></app-lab-results>
       </div>
     </div>

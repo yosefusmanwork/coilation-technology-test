@@ -1,14 +1,17 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, SimpleChanges, ViewChild } from '@angular/core';
 import { ChartConfiguration } from 'chart.js';
+import { BaseChartDirective } from 'ng2-charts';
 import { DiagnosisHistory } from 'src/app/models/patient.model';
 @Component({
   selector: 'app-diagnosis-history',
   templateUrl: './diagnosis-history.component.html',
   styleUrls: ['./diagnosis-history.component.scss'],
 })
+
 export class DiagnosisHistoryComponent {
 
   @Input() diagnosisHistory: DiagnosisHistory[] = [];
+  @ViewChild(BaseChartDirective) chart: BaseChartDirective | undefined;
   // Line Chart Options
   lineChartData: ChartConfiguration<'line'>['data'] = {
     labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
@@ -45,4 +48,14 @@ export class DiagnosisHistoryComponent {
       y: { beginAtZero: false },
     },
   };
+
+  ngOnChanges(changes: SimpleChanges) {
+    if (changes['diagnosisHistory'] && this.diagnosisHistory && this.diagnosisHistory.length) {
+      // Example: update chart data based on new diagnosisHistory
+      this.lineChartData.labels = this.diagnosisHistory.map(d => d.month);
+      this.lineChartData.datasets[0].data = this.diagnosisHistory.map(d => d.blood_pressure.systolic.value);
+      this.lineChartData.datasets[1].data = this.diagnosisHistory.map(d => d.blood_pressure.diastolic.value);
+      this.chart?.update();
+    }
+  }
 }
