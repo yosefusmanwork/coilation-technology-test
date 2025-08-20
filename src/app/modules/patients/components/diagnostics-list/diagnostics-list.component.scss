@@ -1,0 +1,23 @@
+.patient-diagnostics {
+  .header-card {
+    background: #F6F7F8 0% 0% no-repeat padding-box;
+    border-radius: 24px; 
+    opacity: 1;
+    padding: 12px 16px;
+    margin-bottom: 12px;   
+
+    .row {
+      width: 100%;
+      display: flex;
+    }
+    .col {
+      flex: 1;
+      font-weight: 600;
+    }
+  }
+
+  hr{
+    color: #cbced1;
+  }
+ 
+}

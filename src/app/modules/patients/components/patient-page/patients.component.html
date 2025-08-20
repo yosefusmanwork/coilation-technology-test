@@ -4,7 +4,8 @@
     <!-- Patients Sidebar -->
     <div class="col-lg-3 col-md-4">
       <div class="card p-3 h-100">
-        <app-patient-list [patients]="patients" [selectedPatientId]="activePatientId" ></app-patient-list>
+        <app-patient-list [patients]="patients" [selectedPatientId]="activePatient?.id ?? 0"
+          (patientSelected)="onPatientSelected($event)"></app-patient-list>
       </div>
     </div>
 
@@ -23,29 +24,7 @@
 
       <!-- Diagnostic List -->
       <div class="card p-3">
-        <h6 class="fw-bold">Diagnostic List</h6>
-        <table class="table table-sm">
-          <thead>
-            <tr>
-              <th>Problem/Diagnosis</th>
-              <th>Description</th>
-              <th>Status</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Hypertension</td>
-              <td>Chronic high blood pressure</td>
-              <td><span class="badge bg-warning">Under Observation</span></td>
-            </tr>
-            <tr>
-              <td>Type 2 Diabetes</td>
-              <td>Insulin resistance</td>
-              <td><span class="badge bg-success">Cured</span></td>
-            </tr>
-            <!-- more rows -->
-          </tbody>
-        </table>
+        <app-diagnostics-list [diagnostics]="activePatient?.diagnostic_list ?? []"></app-diagnostics-list>
       </div>
     </div>
 

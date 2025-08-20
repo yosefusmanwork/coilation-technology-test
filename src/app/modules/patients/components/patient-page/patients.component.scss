@@ -22,38 +22,3 @@
   font-weight: 600;
   border-radius: 12px;
 }
-
-.patient-list li {
-  padding: 8px 10px;
-  border-radius: 8px;
-  cursor: pointer;
-  margin-bottom: 6px;
-}
-.patient-list li.active {
-  background: #E6FCF9;
-  color: #00796B;
-  font-weight: 600;
-}
-
-/* Search Tray (hidden by default) */
-.search-tray {
-  position: fixed;
-  top: 0;
-  right: -320px; /* hidden offscreen */
-  width: 320px;
-  height: 100vh;
-  background: #fff;
-  box-shadow: -2px 0 8px rgba(0,0,0,0.1);
-  padding: 16px;
-  transition: right 0.3s ease-in-out;
-  z-index: 1050;
-}
-.search-tray.active {
-  right: 0; /* slide in */
-}
-.tray-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 16px;
-}

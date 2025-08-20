@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { Patient } from 'src/app/models/patient.model';
 
 @Component({
@@ -9,11 +9,14 @@ import { Patient } from 'src/app/models/patient.model';
 export class PatientListComponent {
   @Input() patients: Patient[] = [];
   @Input() selectedPatientId: number = 0;
+  @Output() patientSelected = new EventEmitter<number>();
   searchTerm: string = '';
 
   constructor() {}
 
   selectPatient(patientId: number): void {
     this.selectedPatientId = patientId;
+    this.patientSelected.emit(patientId);
   }
+
 }

@@ -1,0 +1,21 @@
+<h6 class="fw-bold mb-">Diagnostics List</h6>
+<div class="patient-diagnostics fs-sm">
+    <!-- Header row -->
+    <div class="header-card d-flex">
+        <div class="col">Problem/Diagnosis</div>
+        <div class="col">Description</div>
+        <div class="col">Status</div>
+    </div>
+
+    <!-- Body rows -->
+
+    <div *ngFor="let diagnostic of diagnostics">
+        <div class="row-card d-flex px-3">
+            <div class="col text-start fs-sm text-muted">{{ diagnostic.name }}</div>
+            <div class="col text-start fs-sm text-muted">{{ diagnostic.description }}</div>
+            <div class="col text-start fs-sm text-muted">{{ diagnostic.status }}</div>
+        </div>
+        <hr />
+    </div>
+
+</div>

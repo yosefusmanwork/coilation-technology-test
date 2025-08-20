@@ -5,15 +5,13 @@ import { Patient } from 'src/app/models/patient.model';
 @Component({
   selector: 'app-patients',
   templateUrl: './patients.component.html',
-  styleUrls: ['./patients.component.scss']
+  styleUrls: ['./patients.component.scss'],
 })
 export class PatientsComponent implements OnInit {
   patients: Patient[] = [];
-  activePatientId: number = 0;
+  activePatient: Patient | null = null;
 
-
-
-  constructor( private patientService: PatientService){}
+  constructor(private patientService: PatientService) {}
 
   ngOnInit(): void {
     this.getPatients();
@@ -23,18 +21,18 @@ export class PatientsComponent implements OnInit {
     this.patientService.getPatients().subscribe({
       next: (data: Patient[]) => {
         this.patients = data;
-
         // Select First Patient By Default
-        if(this.patients.length > 0){ 
-          this.activePatientId = this.patients[0].id;
+        if (this.patients.length > 0) {
+          this.activePatient = this.patients[0];
         }
-        
       },
       error: (error) => {
-        alert('Error fetching patients ', );
-      }
-    }
-    );
+        alert('Error fetching patients ');
+      },
+    });
   }
 
+  onPatientSelected(patientId: number) {
+    this.activePatient = this.patients.find((p) => p.id === patientId) ?? null;
+  }
 }

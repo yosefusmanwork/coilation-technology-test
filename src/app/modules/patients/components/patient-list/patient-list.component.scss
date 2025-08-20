@@ -15,3 +15,22 @@
     color: #00796B;
     font-weight: 600;
 }
+
+
+    .input-group {
+        height: 30px; // total height of the search box
+
+        input.form-control {
+            height: 30px; // slightly smaller to fit inside
+            font-size: 0.875rem;
+        }
+
+        .input-group-text {
+            padding: 0 6px;
+
+            img.icon {
+                height: 16px;
+                width: 16px;
+            }
+        }
+    }
