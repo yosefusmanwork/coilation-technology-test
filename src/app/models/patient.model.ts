@@ -42,6 +42,7 @@ export interface Diagnostic {
 
 // Main patient interface
 export interface Patient {
+  id:number,
   name: string;
   gender: string;
   age: number;

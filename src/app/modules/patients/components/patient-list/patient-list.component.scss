@@ -1,0 +1,17 @@
+.patient-list li {
+    padding: 8px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+
+    >div:first-child img {
+        height: 48px;
+        width: 48px;
+        border-radius: 50%; // optional for round image
+    }
+}
+
+.patient-list li.active {
+    background: #E6FCF9;
+    color: #00796B;
+    font-weight: 600;
+}

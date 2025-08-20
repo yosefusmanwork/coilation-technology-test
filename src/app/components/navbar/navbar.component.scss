@@ -16,7 +16,7 @@
     display: flex;
     align-items: center; // vertical centering
     gap: 5px;
-
+    cursor: pointer;
     img {
         height: 14px;
         width: 14px;
@@ -61,10 +61,6 @@
     z-index: 1;
 }
 
-.icon {
-    height: 14px;
-    width: 14px;
-}
 
 .vertical-line {
     border-left: 1px solid #f5f5f5;
@@ -75,6 +71,7 @@
 .profile-icons {
     display: flex;
     gap: 5px;
+    cursor: pointer;
 }
 
 /* Offcanvas nav links */

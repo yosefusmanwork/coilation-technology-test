@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { PatientService } from 'src/app/core/services/patient.service';
+import { Patient } from 'src/app/models/patient.model';
 
 @Component({
   selector: 'app-patients',
@@ -7,7 +8,8 @@ import { PatientService } from 'src/app/core/services/patient.service';
   styleUrls: ['./patients.component.scss']
 })
 export class PatientsComponent implements OnInit {
-  patients: any[] = [];
+  patients: Patient[] = [];
+  activePatientId: number = 0;
 
 
 
@@ -18,15 +20,20 @@ export class PatientsComponent implements OnInit {
   }
 
   getPatients(): void {
-    
-    this.patientService.getPatients().subscribe(
-      (data: any[]) => {
+    this.patientService.getPatients().subscribe({
+      next: (data: Patient[]) => {
         this.patients = data;
-        console.log(this.patients)
+
+        // Select First Patient By Default
+        if(this.patients.length > 0){ 
+          this.activePatientId = this.patients[0].id;
+        }
+        
       },
-      (error: any) => {
-        console.error('Error fetching patients:', error);
+      error: (error) => {
+        alert('Error fetching patients ', );
       }
+    }
     );
   }
 

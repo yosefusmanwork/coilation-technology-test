@@ -1,1 +1,23 @@
-<p>patient-list works!</p>
+<div class="d-flex align-items-center gap-2">
+    <h6 class="fw-bold mb-2">Patients</h6>
+    <div class="input-group">
+        <input type="text" class="form-control" placeholder="Search" aria-label="Search" [(ngModel)]="searchTerm">
+        <span class="input-group-text">
+            <img src="assets/icons/search.png" alt="" class="icon">
+        </span>
+    </div>
+</div>
+
+<ul class="list-unstyled patient-list">
+    <li *ngFor="let patient of patients | patientFilter:searchTerm" class="d-flex justify-content-between my-2"
+        [ngClass]="{'active': selectedPatientId == patient.id}" (click)="selectPatient(patient.id)">
+        <div class="d-flex gap-3 align-items-center">
+            <img [src]="patient.profile_picture" alt="">
+            <div>
+                <div class="fs-sm fw-medium"> {{patient.name}} </div>
+                <small class="fs-xs text-muted">{{patient.gender}}, {{patient.age}}</small>
+            </div>
+        </div>
+        <img class="icon" src="assets/icons/three-dots.svg" alt="three-dots">
+    </li>
+</ul>

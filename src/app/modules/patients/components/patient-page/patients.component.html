@@ -1,20 +1,10 @@
-<div class="container-fluid py-3">
+<div class="py-3">
   <div class="row g-3">
-    
+
     <!-- Patients Sidebar -->
     <div class="col-lg-3 col-md-4">
       <div class="card p-3 h-100">
-        <h6 class="fw-bold mb-2">Patients</h6>
-        <div class="input-group mb-3">
-          <input type="text" class="form-control" placeholder="Search">
-          <span class="input-group-text"><i class="bi bi-search"></i></span>
-        </div>
-        <ul class="list-unstyled patient-list">
-          <li class="active">Jessica Taylor <small class="text-muted">Female, 28</small></li>
-          <li>Emily Williams <small class="text-muted">Female, 18</small></li>
-          <li>Ryan Johnson <small class="text-muted">Male, 45</small></li>
-          <!-- more patients -->
-        </ul>
+        <app-patient-list [patients]="patients" [selectedPatientId]="activePatientId" ></app-patient-list>
       </div>
     </div>
 
