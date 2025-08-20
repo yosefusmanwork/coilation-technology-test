@@ -8,6 +8,7 @@ import { PatientFilterPipe } from 'src/app/core/pipes/patient-filter.pipe';
 import { FormsModule } from '@angular/forms';
 import { DiagnosticsListComponent } from './components/diagnostics-list/diagnostics-list.component';
 import { LabResultsComponent } from './components/lab-results/lab-results.component';
+import { ProfileComponent } from './components/profile/profile.component';
 
 
 @NgModule({
@@ -16,7 +17,8 @@ import { LabResultsComponent } from './components/lab-results/lab-results.compon
     PatientListComponent,
     PatientFilterPipe,
     DiagnosticsListComponent,
-    LabResultsComponent
+    LabResultsComponent,
+    ProfileComponent
   ],
   imports: [
     CommonModule,
