@@ -1,0 +1,37 @@
+ .profile-img {
+     width: 100px;
+     height: 100px;
+     border-radius: 50%;
+     object-fit: cover;
+     margin-bottom:10px;
+ }
+
+ .info-row{
+    display: flex;
+    align-items: center;
+    margin: 10px 0px;
+    .img{
+        padding: 7px 7px;
+        border-radius: 100%;
+        background-color: #F6F7F8;
+        margin-right: 10px;
+        .info-icon{
+            width: 30px;
+            height: 30px;
+        }
+    }
+    .calendar{
+        padding: 10px 15px;
+        border-radius: 100%;
+        background-color: #F6F7F8;
+        margin-right: 10px;
+    }
+ }
+
+ .btn{
+    background-color: #01F0D0;
+    border-color: #01F0D0;
+    color: black;
+    border-radius: 20px;
+    padding: 3px 20px;
+ }

@@ -31,16 +31,8 @@
     <!-- Profile Section -->
     <div class="col-lg-3 col-12">
       <!-- Profile Card -->
-      <div class="card p-3 mb-3 text-center">
-        <img src="assets/pictures/patient.png" class="rounded-circle mb-2" width="100" height="100" alt="">
-        <h6 class="fw-bold">Jessica Taylor</h6>
-        <small class="text-muted">Female, 28</small>
-        <ul class="list-unstyled text-start mt-3">
-          <li><i class="bi bi-calendar"></i> 23 Aug 1996</li>
-          <li><i class="bi bi-telephone"></i> (415) 555-1234</li>
-          <li><i class="bi bi-shield"></i> Sunrise Health Assurance</li>
-        </ul>
-        <button class="btn btn-teal w-100 mt-2">Show All Information</button>
+      <div class="card p-3 mb-3">
+        <app-profile [patient]="activePatient"></app-profile>
       </div>
 
       <!-- Lab Results -->

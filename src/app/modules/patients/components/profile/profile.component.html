@@ -1,0 +1,77 @@
+
+    <div class="text-center">
+        <img [src]="patient?.profile_picture" alt="Profile Picture" class="profile-img">
+        <h6 class="fw-bold">{{patient?.name}}</h6>
+    </div>
+
+    <div>
+        <div class="info-row">
+            <div class="calendar">
+                <img src="assets/icons/calendar.svg" class="icon" />
+            </div>
+            <div>
+                <div class="fs-xs">
+                    Date Of Birth
+                </div>
+                <div class="fw-bold fs-xs">
+                    {{patient?.date_of_birth}}
+                </div>
+            </div>
+        </div>
+        <div class="info-row">
+             <div class="img">
+                 <img src="assets/icons/female.svg" class="info-icon" />
+             </div>
+            <div>
+                <div class="fs-xs">
+                    Gender
+                </div>
+                <div class="fw-bold fs-xs">
+                    {{patient?.gender}}
+                </div>
+            </div>
+        </div>
+        <div class="info-row">
+             <div class="img">
+                 <img src="assets/icons/phone.svg" class="info-icon" />
+             </div>
+            <div>
+                <div class="fs-xs">
+                    Contact Info
+                </div>
+                <div class="fw-bold fs-xs">
+                    {{patient?.phone_number}}
+                </div>
+            </div>
+        </div>
+        <div class="info-row">
+             <div class="img">
+                 <img src="assets/icons/phone.svg" class="info-icon" />
+             </div>
+            <div>
+                <div class="fs-xs">
+                    Emergency Contacts
+                </div>
+                <div class="fw-bold fs-xs">
+                    {{patient?.emergency_contact}}
+                </div>
+            </div>
+        </div>
+        <div class="info-row">
+             <div class="img">
+                 <img src="assets/icons/insurance.svg" class="info-icon" />
+             </div>
+            <div>
+                 <div class="fs-xs">
+                    Insurance Provider
+                </div>
+                <div class="fw-bold fs-xs">
+                    {{patient?.insurance_type}}
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <div class="text-center">
+        <button class="btn fw-medium fs-xs">Show All Information</button>
+    </div>
