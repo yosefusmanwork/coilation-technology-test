@@ -13,13 +13,7 @@
     <div class="col-lg-6 col-md-8">
       <!-- Diagnosis History -->
       <div class="card p-3 mb-3">
-        <h6 class="fw-bold">Diagnosis History</h6>
-        <canvas id="bpChart" height="120"></canvas>
-        <div class="d-flex justify-content-between mt-3">
-          <div class="mini-card blue">Respiratory Rate <br><b>20 bpm</b></div>
-          <div class="mini-card pink">Temperature <br><b>98.6°F</b></div>
-          <div class="mini-card red">Heart Rate <br><b>78 bpm</b></div>
-        </div>
+        <app-diagnosis-history [diagnosisHistory]="activePatient?.diagnosis_history ?? []"></app-diagnosis-history>
       </div>
 
       <!-- Diagnostic List -->

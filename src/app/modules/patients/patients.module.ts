@@ -9,8 +9,8 @@ import { FormsModule } from '@angular/forms';
 import { DiagnosticsListComponent } from './components/diagnostics-list/diagnostics-list.component';
 import { LabResultsComponent } from './components/lab-results/lab-results.component';
 import { ProfileComponent } from './components/profile/profile.component';
-
-
+import { DiagnosisHistoryComponent } from './components/diagnosis-history/diagnosis-history.component';
+import { NgChartsModule } from 'ng2-charts'; 
 @NgModule({
   declarations: [
     PatientsComponent,
@@ -18,12 +18,15 @@ import { ProfileComponent } from './components/profile/profile.component';
     PatientFilterPipe,
     DiagnosticsListComponent,
     LabResultsComponent,
-    ProfileComponent
+    ProfileComponent,
+    DiagnosisHistoryComponent
   ],
   imports: [
     CommonModule,
     PatientsRoutingModule,
-    FormsModule
+    FormsModule,
+    NgChartsModule
+    
   ]
 })
 export class PatientsModule { }
